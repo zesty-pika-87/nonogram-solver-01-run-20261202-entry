@@ -13,7 +13,7 @@ import { lineSolve, probe, search, UNKNOWN } from './nonogram.mjs';
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-// Work is counted in line solves. A 70x70 line solve is ~4900 cells of DP;
+// Work is counted in line solves.  A 70x70 line solve is ~4900 cells of DP;
 // the whole set must stay well inside the 60 s wall (target ~20 s), so the
 // budget is split across puzzles by size, largest first in the second pass.
 function budgetFor(puzzle) {
