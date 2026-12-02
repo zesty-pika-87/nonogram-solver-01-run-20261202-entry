@@ -1,4 +1,4 @@
-// Nonogram solver: full depth-first search over the kit's DP line solver,
+// Nonogram solver:  full depth-first search over the kit's DP line solver,
 // with probing for the medium puzzles that need it.
 // Beats the house baseline (line-guess: line solving + 100 shallow, non-nested
 // guesses) by searching properly: nested guesses, no 100-guess cap. The large
